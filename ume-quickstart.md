@@ -1,4 +1,4 @@
-【前提条件 】
+【前提条件 】<br>
 1.开发IDE：Eclipse 4.6  - 参考《UME开发指南 - 开发环境配置》<br>
 2.JDK：1.7或以上 - 参考《UME开发指南 - 开发环境配置》<br>
 3.Apache Maven 3.3.9 - 参考《UME开发指南 - 开发环境配置》<br>
@@ -6,7 +6,7 @@
 创建Quick Start项目需在Eclipse 中导入 远程Git仓库上的 [ume-archetype-catalog]模版 - 参考《UME开发指南-开发环境配置》-【A: 打包安装】-【安装步骤4】<br>
 模版链接：<br>
 https://raw.githubusercontent.com/ume-team/ume-repository/master/ume-archetype-catalog.xml
-<br>
+<br><br>
 【新建UME项目】<br>
 1.从Eclipse的菜单里选择 [Window]>[File]>[New]>[Other], 
 在弹出的窗口中选择 [Maven]>[Maven Project]，点击 [Next]<br>
@@ -20,8 +20,8 @@ https://raw.githubusercontent.com/ume-team/ume-repository/master/ume-archetype-c
 点击[Finish]后， 等待项目自动Build完成<br>
 （第一次Build时通常需要较长时间，请耐心等待）<br>
 5.Build完后，确认Eclipse中该项目无任何编译错误信息出现<br>
-<br>
-【启动运行样本 】<br>
+<br><br>
+【启动·运行项目】<br>
 1.设置WEB服务器的访问参数 <br>
 打开 [src/main/resources/application.properties]， 根据实际需求更改，例如：<br>
 <li>server.contextPath=/ume-quickstart-boot<br>
@@ -36,7 +36,7 @@ spring-boot:run<br>
 http://localhost:8080/ume-quickstart-boot/rest/s01/ume-quickstart-boot-003/[" Fleetwood Mac"]<br>
 <br>
 确认以上各步骤，完成设置。<br>
-<br>
+<br><br>
 【备注1：修改开发用数据库的连接信息】<br>
 数据库连接配置文件位于： [src/main/resources/application.properties]，
 根据项目需要修改，例如：<br>
