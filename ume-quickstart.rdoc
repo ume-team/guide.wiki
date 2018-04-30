@@ -19,7 +19,7 @@
     https://raw.githubusercontent.com/ume-team/ume-repository/master/ume-archetype-catalog.xml
    [Description:] 栏输入“ume-archetype-catalog”,点击 [Apply] - [OK]。
 
-三 使用UME框架的Quickstart脚手架快速创建项目原型<br>
+三 使用UME框架的Quickstart脚手架快速创建项目原型
   1.在Eclipse的菜单里选择 [Window]>[File]>[New]>[Other], 在弹出的窗口中选择 [Maven]>[Maven Project]，点击 [Next]
 
   2.选择项目所属的工作区，然后点击 [Next]
